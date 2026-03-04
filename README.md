@@ -1,0 +1,2 @@
+# Django_Project_CURD_Serializers
+_CURD_Serializers_
